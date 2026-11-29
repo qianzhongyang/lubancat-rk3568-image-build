@@ -89,7 +89,7 @@ chk "python3"      "python3 -V"               "Python 3"
 chk "python2(shim)" "python2 -V"              "Python 3"
 chk "make"         "make --version"           "GNU Make"
 chk "dtc"          "dtc --version"            "DTC"
-chk "fdtget"       "fdtget --help 2>&1"       "fdtget"
+chk "fdtget"       "fdtget --help 2>&1"       "Usage"
 chk "flex"         "flex --version"           "flex"
 chk "bison"        "bison --version"          "Bison"
 chk "lz4"          "lz4 --version 2>&1"       "lz4"
@@ -104,7 +104,7 @@ printf '  %-22s %s\n' "binfmt aarch64" \
 GCC_MAJOR=$(gcc -dumpversion 2>/dev/null | cut -d. -f1)
 if [ "${GCC_MAJOR:-0}" -ge 15 ] 2>/dev/null; then
   printf '  %-22s %s\n' "ncurses 检测" \
-    "GCC ${GCC_MAJOR}，menuconfig 需加 HOST_EXTRACFLAGS=-Wno-implicit-int（见 README 3.3）"
+    "GCC ${GCC_MAJOR}，menuconfig 需加 HOST_EXTRACFLAGS=-Wno-implicit-int（见 README 5.6）"
 else
   printf '  %-22s %s\n' "ncurses 检测" "GCC ${GCC_MAJOR:-?}，无 C23 问题"
 fi
