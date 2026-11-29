@@ -1068,9 +1068,9 @@ wget -c https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-base/releases
 
 仓库在[qianzhongyang/lubancat-rk3568-image-build](https://github.com/qianzhongyang/lubancat-rk3568-image-build/tree/ubuntu/noble) 
 
-镜像发布页：[LubanCat-2 Ubuntu 24.04 XFCE 中文版 20261128](https://github.com/qianzhongyang/lubancat-rk3568-image-build/releases/tag/ubutnu24.04-xfce-cn-20261128)
+镜像发布页：[LubanCat-2 Ubuntu 24.04 XFCE 中文版 20261128](https://github.com/qianzhongyang/lubancat-rk3568-image-build/releases/tag/ubuntu24.04-xfce-cn-20261128)
 
-国内下载镜像：[lubancat2-ubuntu24.04-xfce-cn-20261128-update.img.zst](https://gh-proxy.com/https://github.com/qianzhongyang/lubancat-rk3568-image-build/releases/download/ubutnu24.04-xfce-cn-20261128/lubancat2-ubuntu24.04-xfce-cn-20261128-update.img.zst)
+国内下载镜像：[lubancat2-ubuntu24.04-xfce-cn-20261128-update.img.zst](https://gh-proxy.com/https://github.com/qianzhongyang/lubancat-rk3568-image-build/releases/download/ubuntu24.04-xfce-cn-20261128/lubancat2-ubuntu24.04-xfce-cn-20261128-update.img.zst)
 
 本仓库 `scripts/` 目录下的三个脚本是本文命令的自动化封装，**与章节严格对应**：
 
